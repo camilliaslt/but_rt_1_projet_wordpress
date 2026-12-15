@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	<!-- generator="WordPress.com" created="2026-12-15 09:58"-->
+	<!-- generator="WordPress.com" created="2026-12-15 10:23"-->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -29,7 +29,7 @@
 	<title>soltanicamillia</title>
 	<link>https://soltanicamillia.wordpress.com</link>
 	<description></description>
-	<pubDate>Tue, 15 Dec 2026 09:58:36 +0000</pubDate>
+	<pubDate>Tue, 15 Dec 2026 10:23:53 +0000</pubDate>
 	<language>fr-FR</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url>https://wordpress.com/</wp:base_site_url>
@@ -134,13 +134,17 @@
 
 <!-- wp:paragraph -->
 <p></p>
-<!-- /wp:paragraph -->]]></content:encoded>
+<!-- /wp:paragraph -->
+
+<!-- wp:jetpack/sharing-buttons -->
+<ul class="wp-block-jetpack-sharing-buttons has-normal-icon-size jetpack-sharing-buttons__services-list" id="jetpack-sharing-serivces-list"></ul>
+<!-- /wp:jetpack/sharing-buttons -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>1</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 11:49:54]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 11:49:54]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-13 10:36:30]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-13 09:36:30]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-15 11:21:05]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-15 10:21:05]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[open]]></wp:ping_status>
 		<wp:post_name><![CDATA[about]]></wp:post_name>
@@ -307,9 +311,21 @@
 		<dc:creator><![CDATA[soltanicamillia]]></dc:creator>
 		<guid isPermaLink="false">https://soltanicamillia.wordpress.com/?page_id=9</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:group {"style":{"color":{"background":"#f7f1e8","text":"#4a2c2a"},"elements":{"link":{"color":{"text":"#4a2c2a"}}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-text-color has-background has-link-color" style="color:#4a2c2a;background-color:#f7f1e8"><!-- wp:embed {"url":"https://youtu.be/ealPe32admU?is=AsNHnnQdzqS7vTil","type":"video","providerNameSlug":"youtube","responsive":true,"align":"full","className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed alignfull is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+		<content:encoded><![CDATA[<!-- wp:jetpack/sharing-buttons {"align":"center"} -->
+<ul class="wp-block-jetpack-sharing-buttons aligncenter has-normal-icon-size jetpack-sharing-buttons__services-list" id="jetpack-sharing-serivces-list"><!-- wp:jetpack/sharing-button {"service":"mail","label":"E-mail"} /-->
+
+<!-- wp:jetpack/sharing-button {"service":"facebook","label":"Facebook"} /-->
+
+<!-- wp:jetpack/sharing-button {"service":"whatsapp","label":"WhatsApp"} /-->
+
+<!-- wp:jetpack/sharing-button {"service":"telegram","label":"Telegram"} /-->
+
+<!-- wp:jetpack/sharing-button {"service":"linkedin","label":"LinkedIn"} /--></ul>
+<!-- /wp:jetpack/sharing-buttons -->
+
+<!-- wp:group {"style":{"color":{"background":"#f7f1e8","text":"#4a2c2a"},"elements":{"link":{"color":{"text":"#4a2c2a"}}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-link-color" style="color:#4a2c2a;background-color:#f7f1e8"><!-- wp:embed {"url":"https://youtu.be/ealPe32admU?is=AsNHnnQdzqS7vTil","type":"video","providerNameSlug":"youtube","responsive":true,"align":"center","className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed aligncenter is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://youtu.be/ealPe32admU?is=AsNHnnQdzqS7vTil
 </div></figure>
 <!-- /wp:embed -->
@@ -340,8 +356,8 @@ https://youtu.be/ealPe32admU?is=AsNHnnQdzqS7vTil
 		<wp:post_id>9</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-06 07:31:04]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-06 06:31:04]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-15 10:51:21]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-15 09:51:21]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-15 11:21:08]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-15 10:21:08]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[accueil]]></wp:post_name>
